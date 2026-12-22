@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+frontend/.env
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Local SQLite runtime DB
+data/*.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# AWS SAM build artifacts
+.aws-sam/
+samconfig.toml
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/

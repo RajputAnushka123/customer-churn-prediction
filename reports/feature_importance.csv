@@ -1,0 +1,55 @@
+feature,mean_abs_shap
+Contract_Month-to-Month,1.017737
+Tenure in Months,0.832188
+Number of Referrals,0.666465
+Number of Dependents,0.4047
+Monthly Charge,0.401586
+Age,0.185907
+Contract_Two Year,0.184525
+Payment Method_Credit Card,0.167903
+Avg Monthly GB Download,0.141225
+Total Charges,0.135428
+Total Long Distance Charges,0.132456
+Total Revenue,0.107241
+Online Security_No,0.081309
+Married_No,0.080062
+Premium Tech Support_No,0.066487
+Streaming Movies_No,0.066033
+Avg Monthly Long Distance Charges,0.063795
+Contract_One Year,0.056899
+Multiple Lines_No,0.053268
+Internet Type_Cable,0.044262
+Streaming Music_No,0.04417
+Offer_Offer B,0.03284
+Total Extra Data Charges,0.032586
+Paperless Billing_No,0.031176
+Streaming TV_No,0.029362
+Internet Type_Fiber Optic,0.029205
+Online Backup_No,0.026757
+Payment Method_Mailed Check,0.022948
+Online Backup_Yes,0.022615
+Married_Yes,0.022547
+Paperless Billing_Yes,0.022367
+Offer_Offer D,0.022239
+Premium Tech Support_Yes,0.021979
+Online Security_Yes,0.019112
+Gender_Female,0.012581
+Offer_Offer A,0.011413
+Total Refunds,0.011277
+Device Protection Plan_No,0.010576
+Payment Method_Bank Withdrawal,0.0074
+Streaming Movies_Yes,0.006959
+Streaming TV_Yes,0.006652
+Internet Type_DSL,0.00655
+Device Protection Plan_Yes,0.004528
+Streaming Music_Yes,0.003275
+Offer_Offer E,0.002857
+Offer_Offer C,0.002841
+Gender_Male,0.001976
+Unlimited Data_No,0.001569
+Multiple Lines_Yes,0.000656
+Phone Service_No,0.0
+Internet Service_No,0.0
+Phone Service_Yes,0.0
+Internet Service_Yes,0.0
+Unlimited Data_Yes,0.0

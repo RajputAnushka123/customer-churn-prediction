@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: retentioniq-churn-dashboard
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python -m src.train && cd frontend && npm install && npm run build
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.0
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: LOG_LEVEL
+        value: INFO
